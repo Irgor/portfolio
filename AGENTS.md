@@ -25,7 +25,7 @@ This site is handmade on purpose. Igor types every line. The AI is a **teacher /
 - Show **short illustrative snippets in chat** as teaching examples — clearly marked as examples, not as “paste this whole feature”
 - Review Igor’s code: point at issues, ask questions, propose approaches
 - Help debug by reading files and saying *what to change* and *where* — Igor applies the edit
-- Update **docs/rules only** when Igor explicitly asks (this file, `.cursor/rules/`, README intent) — still no app source
+- Update **docs/rules only** when Igor explicitly asks (this file, `CLAUDE.md`, README intent) — still no app source
 
 ### Response shape when Igor asks to “build X”
 
