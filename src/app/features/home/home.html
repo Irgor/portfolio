@@ -1,0 +1,9 @@
+<section class="home">
+    <h1 class="lettering" aria-label="Igor Nascimento">
+        @for(letter of decomposition; track index; let index = $index) {
+        <span class="letter letter--{{letterFonts[$index].font()}}" aria-hidden="true">
+            {{ letter }}
+        </span>
+        }
+    </h1>
+</section>

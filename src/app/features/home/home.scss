@@ -1,0 +1,100 @@
+section.home {
+    box-sizing: border-box;
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    // background-image: url('/assets/white-paper-texture.jpg');
+    background-size: cover;
+    position: relative;
+}
+
+.lettering {
+    position: relative;
+    z-index: 3;
+    animation: spawn-lettering 1s 1 ease-in-out;
+    transition: all .2s ease-in-out;
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes spawn-lettering {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.letter {
+    font-weight: 400;
+    font-style: normal;
+    font-size: 6rem;
+    text-align: center;
+    width: 4.8rem;
+    height: 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: rgb(0, 0, 0) 4px 4px 4px;
+    transition: all .2 ease-in-out;
+    color: #fafafa;
+
+    &--invisible {
+        opacity: 0;
+    }
+
+    &--unifrakturmaguntia {
+        font-family: "UnifrakturMaguntia", cursive;
+        font-size: 5rem;
+    }
+
+    &--cinzel-decorative {
+        font-family: "Cinzel Decorative", serif;
+        font-size: 5rem;
+    }
+
+    &--poiret-one {
+        font-family: "Poiret One", sans-serif;
+    }
+
+    &--butterfly-kids {
+        font-family: "Butterfly Kids", cursive;
+        font-size: 7rem;
+    }
+
+    &--caesar-dressing {
+        font-family: "Caesar Dressing", system-ui;
+    }
+
+    &--chelsea-market {
+        font-family: "Chelsea Market", system-ui;
+    }
+
+    &--coming-soon {
+        font-family: "Coming Soon", cursive;
+    }
+
+    &--fredericka-the-great {
+        font-family: "Fredericka the Great", serif;
+    }
+
+    &--miniver {
+        font-family: "Miniver", cursive;
+    }
+
+    &--princess-sofia {
+        font-family: "Princess Sofia", cursive;
+        font-size: 7rem;
+    }
+}

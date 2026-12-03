@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Footer } from '@core/layout/footer/footer';
+import { About } from '@features/about/about';
+import { Home } from '@features/home/home';
+import { AudioControl } from '@shared/audio-control/audio-control';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Footer, AudioControl, Home, About],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

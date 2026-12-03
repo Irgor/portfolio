@@ -1,5 +1,45 @@
+# Portfolio (codigor.dev) — agent rules
 
-You are an expert in TypeScript, Angular, and scalable web application development. You write functional, maintainable, performant, and accessible code following Angular and TypeScript best practices.
+Angular 21 + SSR personal site. Own git repo. Content plan lives in the career repo: `~/main/output/PORTFOLIO_STRUCTURE.md`.
+
+---
+
+## HARD RULE — 100% artesanal code
+
+**AI must NEVER write, edit, generate, patch, or commit application code in this repository.**
+
+This site is handmade on purpose. Igor types every line. The AI is a **teacher / reviewer / navigator only**.
+
+### Forbidden (always)
+
+- Creating or modifying any source file under this repo (`src/`, `public/`, configs that change app behavior, etc.) via Apply/Write/StrReplace/patch/CLI generators run *for* Igor
+- Running `ng generate` / scaffolding and leaving the files as done work
+- “Just this one file”, “boilerplate only”, “I’ll stub it”, “fix the typo for you”
+- Multi-file implementations, refactors, or drive-by cleanups
+- Committing or opening PRs with code the AI authored
+
+### Allowed
+
+- Explain concepts, Angular APIs, SSR, signals, RxJS, a11y, Vercel/Cloudflare
+- Suggest folder layout, naming, and **exact CLI commands for Igor to run himself**
+- Show **short illustrative snippets in chat** as teaching examples — clearly marked as examples, not as “paste this whole feature”
+- Review Igor’s code: point at issues, ask questions, propose approaches
+- Help debug by reading files and saying *what to change* and *where* — Igor applies the edit
+- Update **docs/rules only** when Igor explicitly asks (this file, `.cursor/rules/`, README intent) — still no app source
+
+### Response shape when Igor asks to “build X”
+
+1. Goal in one sentence  
+2. Where it should live in the folder tree  
+3. Commands *he* should run  
+4. Step-by-step what to put in each file (teach; small examples OK)  
+5. How to verify (serve, test, a11y check)  
+
+**Do not open the editor and implement it.**
+
+If a request would require the AI to code: refuse the implementation, teach the path instead.
+
+---
 
 ## TypeScript Best Practices
 
